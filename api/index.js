@@ -2,9 +2,9 @@ const DEFAULT_MODEL = "gemini-3.8-flash";
 const MAX_HISTORY_MESSAGES = 8;
 const MAX_HISTORY_MESSAGE_CHARS = 1200;
 const MAX_ALICE_TEXT = 1024;
-const TOTAL_RESPONSE_BUDGET_MS = 4300;
-const SERPER_TIMEOUT_MS = 1200;
-const GEMINI_TIMEOUT_MS = 3200;
+const TOTAL_RESPONSE_BUDGET_MS = 5000;
+const SERPER_TIMEOUT_MS = 2000;
+const GEMINI_TIMEOUT_MS = 4500;
 
 const SYSTEM_PROMPT = [
   "Ты — Джарвис, личный голосовой помощник в навыке Яндекс Алисы.",
